@@ -1820,7 +1820,7 @@
     </script>
 
     <p class="doctype">Relatório técnico &middot; 11ª emissão &middot; <!--ATUALIZADO:inicio-->
-atualizado em <time datetime="2026-12-03">03/12/2026</time>
+atualizado em <time datetime="2026-12-10">10/12/2026</time>
 <!--ATUALIZADO:fim--></p>
     <h1>Auditoria das Entregas Amazônia 3D</h1>
     <p class="standfirst">
@@ -1931,19 +1931,14 @@ atualizado em <time datetime="2026-12-03">03/12/2026</time>
     <div class="tiles"><b>gdalinfo</b>TIFFReadDirectory: Failed to read directory at offset 400000004</div>
     <div class="action"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span><b>Ação.</b> Reenviar <code>ORTOFOTO_1417144.tif</code> e conferir o <code>NP_1417144.laz</code> da ENTREGA_11, verificando a integridade na origem antes do envio.</span></div>
   </details></article>
-  <article id="a-sem-dado-utilizavel" class="finding crit">
+  <article id="a-e05-entrada" class="finding crit">
     <details><summary>
-    <div class="fhead"><span class="rank">03</span><h3>Três nuvens sem dado utilizável</h3><span class="st aberto">Reenvio necessário</span><span class="pill">ENTREGA_06 &middot; 3 tiles</span><time class="quando" datetime="2026-10-09">09/10/2026</time><svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></div>
+    <div class="fhead"><span class="rank">03</span><h3>ENTREGA_05: 47 nuvens numa subpasta <code>ENTRADA/</code>, ao lado das antigas</h3><span class="st aberto">Esclarecimento necessário</span><span class="pill">47 tiles &middot; 16,6 GiB</span><time class="quando" datetime="2026-12-10">10/12/2026</time><svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></div>
   </summary>
     <p class="origem">Medido na <a href="#densidade">seção 08</a>.</p>
-    <div class="scroller bare"><table class="plain">
-      <thead><tr><th scope="col">Arquivo</th><th scope="col">Tamanho</th><th scope="col">Pontos no cabeçalho</th></tr></thead>
-      <tbody>
-        <tr><td><code>NP_1405229.laz</code></td><td class="sup">236 MiB</td><td class="sup">0</td></tr>
-        <tr><td><code>NP_1405233.laz</code></td><td class="sup">549 MiB</td><td class="sup">0</td></tr>
-        <tr><td><code>NP_1409221.laz</code></td><td class="sup">0 byte</td><td class="sup">—</td></tr>
-      </tbody></table></div>
-    <div class="action"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span><b>Ação.</b> Gerar de novo os dois com zero pontos e retransmitir o <code>NP_1409221.laz</code>.</span></div>
+    <p>Em 01/12/2026 entraram em <code>ENTREGA_05/1_Nuvem_de_Pontos/ENTRADA/</code> 47 nuvens, de <code>NP_1415147</code> a <code>NP_1415193</code>, com o mesmo nome das que já estão na pasta. O conteúdo é outro: 16,6 GiB contra 23,5 GiB, e a contagem de pontos difere de −3,7% a +0,9% (mediana −2,7%). Na mesma leva, MDT, MDS e MDSn desses 47 tiles foram regravados; as nuvens da pasta, de 26/06/2026, ficaram como estavam.</p>
+    <p>Não há como saber qual das duas nuvens é a final, e os modelos novos podem ter saído de uma nuvem que não está onde o padrão do acervo a procura. A auditoria, o censo de densidade e a medição da seção 09 usam a nuvem da pasta e ignoram a subpasta. Até 10/12/2026, o censo e a medição contavam as 47 duas vezes (1.045 talhões na E05, em vez de 998).</p>
+    <div class="action"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span><b>Ação.</b> Confirmar qual versão é a final. Se for a de <code>ENTRADA/</code>, gravá-la na pasta no lugar da antiga e remover a subpasta.</span></div>
   </details></article>
   <article id="a-np1434187-sem-classe" class="finding crit">
     <details><summary>
@@ -1955,38 +1950,36 @@ atualizado em <time datetime="2026-12-03">03/12/2026</time>
   </details></article>
   <article id="a-e12-crs-graus" class="finding crit">
     <details><summary>
-    <div class="fhead"><span class="rank">05</span><h3>Oito arquivos regravados em graus: sete da ENTREGA_12, um da ENTREGA_11</h3><span class="st aberto">Reenvio necessário</span><span class="pill">E12 e E11 &middot; 8 arquivos</span><time class="quando" datetime="2026-11-26">26/11/2026</time><svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></div>
+    <div class="fhead"><span class="rank">05</span><h3>Arquivos regravados em graus: a ENTREGA_12 voltou para UTM reamostrada; uma nuvem da ENTREGA_11 segue em graus</h3><span class="st parcial">Reenvio parcial</span><span class="pill">E12 5 MDT &middot; E11 1 nuvem</span><time class="quando" datetime="2026-12-10">10/12/2026</time><svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></div>
   </summary>
-    <p>Na regravação de 28/10/2026, três MDT e uma nuvem passaram de SIRGAS 2000 / UTM 20S (EPSG:31980), em metros, para WGS 84 geográfico (EPSG:4326), em graus. A de 13/11/2026 repetiu o defeito em mais um MDT e duas nuvens, e a regravação da ENTREGA_11 em 24/11/2026 o levou a outra entrega: a nuvem <code>NP_1436147.laz</code>, que agora declara EPSG:4326. Os <code>.prj</code> dos quatro MDT têm 138 bytes (<code>GCS_WGS_1984</code>), contra 503 nos outros 588.</p>
+    <p>Na regravação de 28/10/2026, três MDT e uma nuvem da ENTREGA_12 passaram de SIRGAS 2000 / UTM 20S (EPSG:31980), em metros, para WGS 84 geográfico (EPSG:4326), em graus; a de 13/11 repetiu o defeito em mais um MDT e duas nuvens, e a regravação da ENTREGA_11 em 24/11 o levou à nuvem <code>NP_1436147.laz</code>.</p>
+    <p>Em 30/11/2026 o fornecedor regravou nuvem e MDT de cinco tiles da E12 (<code>1391120</code>, <code>1396147</code>, <code>1401130</code>, <code>1403121</code> e <code>1404129</code>). As três nuvens que estavam em graus voltaram a EPSG:31980, com densidade normal (83, 120 e 78 pts/m²), e estão resolvidas. Os cinco MDT também voltaram a EPSG:31980, mas não na grade do acervo:</p>
     <div class="scroller bare"><table class="plain">
-      <thead><tr><th scope="col">Arquivo</th><th scope="col">Antes</th><th scope="col">Agora</th></tr></thead>
+      <thead><tr><th scope="col">MDT</th><th scope="col">Pixel</th><th scope="col">Tamanho</th><th scope="col">Origem X</th></tr></thead>
       <tbody>
-        <tr><td><code>MDT_1391120.tif</code></td><td>EPSG:31980, pixel 0,5 m</td><td>EPSG:4326, pixel 4,52e-6°</td></tr>
-        <tr><td><code>MDT_1396147.tif</code></td><td>EPSG:31980, pixel 0,5 m</td><td>EPSG:4326, pixel 4,52e-6°</td></tr>
-        <tr><td><code>MDT_1404129.tif</code></td><td>EPSG:31980, pixel 0,5 m</td><td>EPSG:4326, pixel 4,52e-6°</td></tr>
-        <tr><td><code>NP_1396147.laz</code></td><td>UTM, 38.457.640 pontos</td><td>graus, 38.308.928 pontos</td></tr>
-        <tr><td><code>MDT_1403121.tif</code> (13/11)</td><td>EPSG:31980, pixel 0,5 m</td><td>EPSG:4326, pixel 4,52e-6°</td></tr>
-        <tr><td><code>NP_1401130.laz</code> (13/11)</td><td>UTM</td><td>graus (longitude −63)</td></tr>
-        <tr><td><code>NP_1403121.laz</code> (13/11)</td><td>UTM</td><td>graus (longitude −64)</td></tr>
-          <tr><td><code>ENTREGA_11/NP_1436147.laz</code> (24/11)</td><td>UTM, 33.018.495 pontos</td><td>EPSG:4326, 30.603.049 pontos</td></tr>
+        <tr><td><code>MDT_1391121.tif</code> (vizinho, de 28/10)</td><td>0,5 m</td><td>2004 × 2004</td><td>437957,858</td></tr>
+        <tr><td><code>MDT_1391120.tif</code> (30/11)</td><td>0,49972 m</td><td>2005 × 2005</td><td>436957,762</td></tr>
+        <tr><td><code>MDT_1404129.tif</code> (30/11)</td><td>0,49972 m</td><td>2005 × 2005</td><td>445958,619</td></tr>
       </tbody></table></div>
-    <p>Em graus, o MDT não alinha com os vizinhos nem com MDS, MDSn e ortofoto do mesmo tile, e a nuvem quebra todo cálculo métrico. No Earth Engine ficaram as versões anteriores, em UTM; desde 18/11/2026 a substituição de asset recusa arquivo em coordenada geográfica. As quatro nuvens em graus ficam fora da medição da seção 09 e do censo de densidade até o reenvio; o registro da versão anterior, que descrevia um arquivo que já não existe, foi arquivado. A leva de 28/10 trouxe de volta um <code>Thumbs.db</code> em <code>ENTREGA_12/2_MDT/GEOTIFF/</code>.</p>
-    <div class="action"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span><b>Ação.</b> Reenviar os oito arquivos, com <code>.prj</code> e <code>.tfw</code>, em EPSG:31980 e pixel de 0,5 m no MDT; remover o <code>Thumbs.db</code>.</span></div>
+    <p>Os cinco têm o mesmo pixel e o mesmo tamanho: foram reprojetados da versão em graus, não gerados de novo a partir da nuvem. A célula não cai sobre a dos vizinhos (a origem fica a cerca de 10 cm da grade deles), e o valor de cada pixel é interpolado duas vezes. A nuvem <code>NP_1396147.laz</code> conta a mesma história: tem 38.308.760 pontos, 168 a menos que a versão em graus e 148.880 a menos que a original. No Earth Engine ficam as versões anteriores a 28/10, na grade do acervo; os MDT reamostrados não as substituem.</p>
+    <p>A <code>ENTREGA_11/NP_1436147.laz</code> segue em EPSG:4326, com 30.603.049 pontos (eram 33.018.495 em UTM), fora da medição da seção 09 e do censo de densidade. O <code>Thumbs.db</code> que a leva de 28/10 trouxe para <code>ENTREGA_12/2_MDT/GEOTIFF/</code> continua lá.</p>
+    <div class="action"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span><b>Ação.</b> Gerar de novo os cinco MDT da ENTREGA_12 a partir da nuvem, com pixel de 0,5 m na grade dos vizinhos; reenviar a <code>NP_1436147.laz</code> da ENTREGA_11 em EPSG:31980; remover o <code>Thumbs.db</code>.</span></div>
   </details></article>
   <article id="a-solo-nao-responde" class="finding crit">
     <details><summary>
-    <div class="fhead"><span class="rank">06</span><h3>Densidade de solo constante com o esforço de voo</h3><span class="st aberto">Pergunta ao fornecedor</span><span class="pill">9.136 talhões</span><time class="quando" datetime="2026-10-09">09/10/2026</time><svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></div>
+    <div class="fhead"><span class="rank">06</span><h3>Densidade de solo constante com o esforço de voo</h3><span class="st aberto">Pergunta ao fornecedor</span><span class="pill">11.612 talhões</span><time class="quando" datetime="2026-12-10">10/12/2026</time><svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></div>
   </summary>
-    <p class="origem">Medido na <a href="#quadricula">seção 09</a>; números de 26/11/2026, com a ENTREGA_16.</p>
+    <p class="origem">Medido na <a href="#quadricula">seção 09</a>; números de 10/12/2026, com a ENTREGA_17 e a ENTREGA_06 regravada.</p>
     <div class="scroller bare"><table class="plain">
       <thead><tr><th scope="col">Medida</th><th scope="col">Densidade total</th><th scope="col">Densidade de solo</th></tr></thead>
       <tbody>
-        <tr><td>Correlação com passadas</td><td class="sup">+0,134</td><td class="sup">+0,016</td></tr>
-        <tr><td>Faixa das medianas por passadas</td><td class="sup">35,2 a 70,3</td><td class="sup">3,84 a 3,89</td></tr>
-        <tr><td>Intervalo interquartílico relativo</td><td class="sup">0,783</td><td class="sup">0,098</td></tr>
+        <tr><td>Correlação com passadas</td><td class="sup">+0,136</td><td class="sup">−0,030</td></tr>
+        <tr><td>Faixa das medianas por passadas</td><td class="sup">35,4 a 70,5</td><td class="sup">3,73 a 3,88</td></tr>
+        <tr><td>Intervalo interquartílico relativo</td><td class="sup">0,773</td><td class="sup">0,101</td></tr>
       </tbody></table></div>
-    <p>Quartis da densidade de solo nos 11.111 talhões cheios: 3,67 e 4,05, mediana 3,86. As medianas por entrega ficam entre 3,79 e 3,93 pts/m²; a ENTREGA_09, que media 1,57, foi reposta em 27/10/2026 e mede 3,80. A especificação contratada não consta desta análise.</p>
-    <div class="action"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span><b>Ação.</b> Perguntar se a classe de solo passa por desbaste ou normalização para a densidade contratada, e com que critério. A resposta define se a densidade média segue como critério de aceite.</span></div>
+    <p>Quartis da densidade de solo nos 11.612 talhões cheios: 3,66 e 4,05, mediana 3,85. As medianas por entrega ficam entre 3,79 e 3,93 pts/m², menos a da ENTREGA_06; a ENTREGA_09, que media 1,57, foi reposta em 27/10/2026 e mede 3,80. A especificação contratada não consta desta análise.</p>
+    <p>A regravação das 423 nuvens da ENTREGA_06, em 01/12/2026, manteve a densidade total (mediana de 65,7 pts/m²) e reclassificou parte do solo como não classificado: a fração de solo caiu de 6,55% para 5,36% dos pontos, a densidade de solo de 3,88 para 3,51 pts/m² de mediana, e os talhões cheios abaixo de 3,5 pts/m² de solo passaram de 4 para 201, de 409. A ocupação em 2×2 não mudou (94% de mediana), o que indica que os pontos retirados do solo estavam onde já havia outros.</p>
+    <div class="action"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span><b>Ação.</b> Perguntar se a classe de solo passa por desbaste ou normalização para a densidade contratada, e com que critério. A resposta define se a densidade média segue como critério de aceite. Perguntar também o que mudou na classificação da ENTREGA_06 em 01/12/2026.</span></div>
   </details></article>
   <article id="a-mdsn-na-pasta-do-mds" class="finding crit">
     <details><summary>
@@ -2004,15 +1997,15 @@ atualizado em <time datetime="2026-12-03">03/12/2026</time>
     <p>Ocupação agregada em 2×2: E02 65,1%, E12 67,3% e E13 66,5%, contra o patamar de 70%. Talhões acima do patamar: 30%, 31% e 30%. Medianas de 3, 4 e 2 passadas de voo. A E13 foi medida em 20/10/2026.</p>
     <p>A ENTREGA_14, medida em 30/10/2026, fica em 70,0%, com 44% dos talhões acima do patamar e mediana de 5 passadas de voo. A ENTREGA_15 também tem mediana de 5 passadas, contadas desde que a trajetória completa chegou ao bucket, em 12/11/2026.</p>
     <p>A ENTREGA_15, medida em 18/11/2026, fica em 77,8%, com 87% dos talhões acima do patamar. A ENTREGA_10, remedida depois da regravação de 190 nuvens em 16/11/2026, fica em 71,7%. A ENTREGA_11, remedida depois da regravação de 176 nuvens em 24/11/2026, fica em 70,8%, com 49% dos talhões acima do patamar.</p>
-    <p>A ENTREGA_16, medida em 26/11/2026, fica em 81,8%, com 99% dos talhões acima do patamar e mediana de 2 passadas de voo — a entrega com menos passadas é a de maior ocupação depois da E06, E07 e E08.</p>
+    <p>A ENTREGA_16, medida em 26/11/2026, fica em 81,8%, com 99% dos talhões acima do patamar e mediana de 2 passadas de voo — a entrega com menos passadas é a de maior ocupação depois da E06, E07 e E08. A ENTREGA_17, medida em 10/12/2026, fica em 75,1%, com 80% dos talhões acima do patamar e mediana de 4 passadas.</p>
     <div class="action"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span><b>Ação.</b> Apresentar ao fornecedor junto com a tabela da seção 09.</span></div>
   </details></article>
   <article id="a-sem-crs" class="finding warn">
     <details><summary>
-    <div class="fhead"><span class="rank">09</span><h3>528 nuvens sem sistema de coordenadas</h3><span class="st aberto">Em aberto</span><span class="pill">E08 271 &middot; E09 244 &middot; E06 13</span><time class="quando" datetime="2026-10-30">30/10/2026</time><svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></div>
+    <div class="fhead"><span class="rank">09</span><h3>516 nuvens sem sistema de coordenadas</h3><span class="st aberto">Em aberto</span><span class="pill">E08 271 &middot; E09 244 &middot; E06 1</span><time class="quando" datetime="2026-12-10">10/12/2026</time><svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></div>
   </summary>
     <p class="origem">Medido na <a href="#quadricula">seção 09</a>.</p>
-    <p>Sem VLR de projeção, só o do laszip. A medição presumiu EPSG:31980 (o de todo talhão que declara CRS) e conferiu por coluna da grade, sem contradição. Eram 1.082 em 09/10/2026; a reposição da ENTREGA_09 em 27/10 trouxe a projeção embutida em 554 nuvens, e restam 244 dela.</p>
+    <p>Sem VLR de projeção, só o do laszip. A medição presumiu EPSG:31980 (o de todo talhão que declara CRS) e conferiu por coluna da grade, sem contradição. Eram 1.082 em 09/10/2026; a reposição da ENTREGA_09 em 27/10 trouxe a projeção embutida em 554 nuvens, e restam 244 dela. A regravação da ENTREGA_06 em 01/12/2026 a trouxe em 12 das 13; falta a <code>NP_1413192.laz</code>.</p>
     <div class="action"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span><b>Ação.</b> Reenviar com a projeção embutida ou confirmar formalmente a zona.</span></div>
   </details></article>
   <article id="a-e04-filtrada" class="finding warn">
@@ -2026,7 +2019,7 @@ atualizado em <time datetime="2026-12-03">03/12/2026</time>
   </details></article>
   <article id="a-substituicoes-sem-aviso" class="finding warn">
     <details><summary>
-    <div class="fhead"><span class="rank">11</span><h3>Arquivos substituídos no lugar, sem aviso</h3><span class="st aberto">Em aberto</span><span class="pill">31.422 objetos &middot; 9 entregas</span><time class="quando" datetime="2026-11-26">26/11/2026</time><svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></div>
+    <div class="fhead"><span class="rank">11</span><h3>Arquivos substituídos no lugar, sem aviso</h3><span class="st aberto">Em aberto</span><span class="pill">34.690 objetos &middot; 10 entregas</span><time class="quando" datetime="2026-12-10">10/12/2026</time><svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></div>
   </summary>
     <div class="scroller bare"><table class="plain">
       <thead><tr><th scope="col">Entrega</th><th scope="col">Substituído</th><th scope="col">Objetos</th><th scope="col">Quando</th></tr></thead>
@@ -2042,8 +2035,11 @@ atualizado em <time datetime="2026-12-03">03/12/2026</time>
         <tr><td>ENTREGA_12</td><td>7 nuvens e 6 MDT</td><td class="sup">37</td><td>13/11</td></tr>
         <tr><td>ENTREGA_10</td><td>190 nuvens e MDT inteiro</td><td class="sup">7.536</td><td>16/11</td></tr>
         <tr><td>ENTREGA_11</td><td>176 nuvens e MDT inteiro, mais 1 MDT da E12</td><td class="sup">4.468</td><td>24/11</td></tr>
+        <tr><td>ENTREGA_12</td><td>5 nuvens e 5 MDT</td><td class="sup">30</td><td>30/11</td></tr>
+        <tr><td>ENTREGA_06</td><td>423 nuvens e MDT inteiro</td><td class="sup">2.533</td><td>01/12</td></tr>
+        <tr><td>ENTREGA_05</td><td>MDT, MDS e MDSn de 47 tiles</td><td class="sup">705</td><td>01/12</td></tr>
       </tbody></table></div>
-    <p>Nomes mantidos e contagem de objetos inalterada. A da E06 só foi vista em 19/10/2026, quando o asset do MDT, de 27/07, se mostrou mais antigo que o arquivo; nuvens, MDS e MDSn da E06 têm a mesma data de 21/08, sem registro anterior que diga se mudaram. Na leva de 29/09 da E04, 169 dos 509 arquivos voltaram idênticos aos já enviados. Os 1.440 MDT trocados da E09 e da E12 já estavam no Earth Engine e foram reingeridos até 31/10/2026, menos os três da E12 que vieram em graus (<a href="#a-e12-crs-graus">achado 05</a>). Os 1.504 MDT da E10 e os cinco da E12 regravados em UTM em 13/11 entraram em reingestão em 18/11/2026. Nas 190 nuvens da E10, a contagem de pontos mudou de −24 a +44 milhões por arquivo, sem mudar a mediana de densidade da entrega (67,7 pts/m²). Os 906 MDT da E11 e um MDT da E12, regravados em 24/11, entraram em reingestão em 26/11/2026; nas 176 nuvens da E11 a contagem de pontos mudou sem mudar a mediana de densidade da entrega (85,1 pts/m²), e uma delas voltou em graus (<a href="#a-e12-crs-graus">achado 05</a>).</p>
+    <p>Nomes mantidos e contagem de objetos inalterada. A da E06 só foi vista em 19/10/2026, quando o asset do MDT, de 27/07, se mostrou mais antigo que o arquivo; nuvens, MDS e MDSn da E06 têm a mesma data de 21/08, sem registro anterior que diga se mudaram. Na leva de 29/09 da E04, 169 dos 509 arquivos voltaram idênticos aos já enviados. Os 1.440 MDT trocados da E09 e da E12 já estavam no Earth Engine e foram reingeridos até 31/10/2026, menos os três da E12 que vieram em graus (<a href="#a-e12-crs-graus">achado 05</a>). Os 1.504 MDT da E10 e os cinco da E12 regravados em UTM em 13/11 entraram em reingestão em 18/11/2026. Nas 190 nuvens da E10, a contagem de pontos mudou de −24 a +44 milhões por arquivo, sem mudar a mediana de densidade da entrega (67,7 pts/m²). Os 906 MDT da E11 e um MDT da E12, regravados em 24/11, entraram em reingestão em 26/11/2026; nas 176 nuvens da E11 a contagem de pontos mudou sem mudar a mediana de densidade da entrega (85,1 pts/m²), e uma delas voltou em graus (<a href="#a-e12-crs-graus">achado 05</a>). Nas 423 nuvens da E06, regravadas em 01/12, a contagem de pontos mudou de −8,2 a +23,9 milhões por arquivo, sem mudar a mediana de densidade da entrega (65,7 pts/m²); 34 voltaram com a mesma contagem. Os 422 MDT da E06 e os 141 modelos da E05 entraram em reingestão em 10/12/2026; os cinco MDT da E12 de 30/11 não, porque estão fora da grade (<a href="#a-e12-crs-graus">achado 05</a>). A leva da E05 trouxe ainda 47 nuvens novas numa subpasta (<a href="#a-e05-entrada">achado 03</a>).</p>
     <div class="action"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg><span><b>Ação.</b> Comunicar toda substituição de arquivo publicado, com entrega, produto e faixa de tiles.</span></div>
   </details></article>
   </section>
@@ -2053,6 +2049,12 @@ atualizado em <time datetime="2026-12-03">03/12/2026</time>
     <h2>Resolvido</h2>
     <p class="lede">Apontado antes e ausente do acervo hoje.</p>
 
+  <article id="r-e06-sem-dado" class="finding ok"><details><summary>
+    <div class="fhead"><h3>ENTREGA_06: três nuvens sem dado utilizável</h3><span class="st fechado">Resolvido</span><span class="pill">3 tiles</span><time class="quando" datetime="2026-12-10">10/12/2026</time><svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></div>
+  </summary>
+    <p class="origem">Medido na <a href="#densidade">seção 08</a>.</p>
+    <p>Na regravação das 423 nuvens da ENTREGA_06, em 01/12/2026, as três voltaram com pontos e geometria normais: <code>NP_1405229.laz</code> com 69,3 pts/m², <code>NP_1405233.laz</code> com 66,4 e <code>NP_1409221.laz</code>, que tinha 0 byte, com 22,3 — dentro da faixa da entrega, que tem talhões a partir de 18,5. Antes, os dois primeiros tinham 0 ponto no cabeçalho e o terceiro estava vazio.</p>
+  </details></article>
   <article id="a-e09-solo-raso" class="finding ok"><details><summary>
     <div class="fhead"><h3>ENTREGA_09: densidade de solo de volta à faixa do acervo</h3><span class="st fechado">Resolvido</span><span class="pill">851 tiles</span><time class="quando" datetime="2026-10-30">30/10/2026</time><svg class="seta" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></div>
   </summary>
@@ -2406,7 +2408,7 @@ atualizado em <time datetime="2026-12-03">03/12/2026</time>
     <p class="lede">
       Pontos por m², do cabeçalho LAS de cada nuvem.
     </p>
-    <p class="achou"><b>O que esta seção achou:</b> <a href="#a-sem-dado-utilizavel">três arquivos sem dado utilizável</a>; <a href="#a-e04-filtrada">ENTREGA_04 filtrada para solo, reposta</a>. O card de cada um está na <a href="#achados">Parte I</a>.</p>
+    <p class="achou"><b>O que esta seção achou:</b> <a href="#a-e05-entrada">47 nuvens da ENTREGA_05 em duplicata numa subpasta</a>; <a href="#a-e04-filtrada">ENTREGA_04 filtrada para solo, reposta</a>; os <a href="#r-e06-sem-dado">três arquivos sem dado utilizável</a> da ENTREGA_06 foram repostos. O card de cada um está na <a href="#achados">Parte I</a>.</p>
 
       <h4>Como medir, e o que cada medida significa</h4>
       <p>
@@ -2634,10 +2636,7 @@ atualizado em <time datetime="2026-12-03">03/12/2026</time>
     <p class="achou"><b>O que esta seção achou:</b> <a href="#a-np1434187-sem-classe">uma nuvem nunca classificada</a>; <a href="#a-e09-solo-raso">ENTREGA_09 com solo raso, corrigido na reposição de 27/10</a>; <a href="#a-solo-nao-responde">a densidade de solo não responde ao voo</a>; <a href="#a-e02-e12-abaixo">ENTREGA_02, ENTREGA_12 e ENTREGA_13 abaixo do patamar</a>; <a href="#a-sem-crs">1.082 nuvens sem sistema de coordenadas</a>. O card de cada um está na <a href="#achados">Parte I</a>.</p>
 
       <!--QUADRICULA_VIGENCIA:inicio-->
-      <div class="action">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
-        <span>Esta seção cobre as 16 entregas medidas até 26/11/2026. ENTREGA 17 não foi medida — a leitura de classes do acervo não é diária.</span>
-      </div>
+
 <!--QUADRICULA_VIGENCIA:fim-->
 
       <h4>Por que a média não bastava</h4>
@@ -2676,17 +2675,17 @@ atualizado em <time datetime="2026-12-03">03/12/2026</time>
 
       <h4>Ocupação por entrega e esforço de voo</h4>
       <p>
-        A trajetória da campanha — <strong>1.279 linhas de voo, 4,63 milhões de
-        épocas de GPS, 88.347 km voados</strong> entre 30/03 e 26/10 de 2026 —
+        A trajetória da campanha — <strong>1.360 linhas de voo, 5,07 milhões de
+        épocas de GPS, 96.477 km voados</strong> entre 30/03 e 18/11 de 2026 —
         permite contar quantas passadas cruzam cada talhão e cruzar isso com a
-        ocupação. A mediana é de 4 passadas por talhão. Das 1.156 linhas do
+        ocupação. A mediana é de 5 passadas por talhão. Das 1.156 linhas do
         primeiro pacote, de 09/10/2026, 1.019 voam leste-oeste, a cerca de
         1.210 m de altura.
       </p>
       <!--QUADRICULA_TABELAS:inicio-->
       <p class="note" style="margin-top:0">
-        Medição de <time datetime="2026-11-26">26/11/2026</time>
-        &middot; 11.842 talhões &middot; 16 entregas.
+        Medição de <time datetime="2026-12-10">10/12/2026</time>
+        &middot; 12.362 talhões &middot; 17 entregas.
       </p>
       <div class="scroller bare">
         <table class="plain">
@@ -2696,15 +2695,16 @@ atualizado em <time datetime="2026-12-03">03/12/2026</time>
             <th scope="col">Passadas</th></tr></thead>
           <tbody>
             <tr><td>ENTREGA 07</td><td class="sup">90,9%</td><td class="sup">100%</td><td class="sup">3,87</td><td class="sup">6</td></tr>
-            <tr><td>ENTREGA 06</td><td class="sup">90,2%</td><td class="sup">96%</td><td class="sup">3,88</td><td class="sup">13</td></tr>
+            <tr><td>ENTREGA 06</td><td class="sup">90,1%</td><td class="sup">96%</td><td class="sup">3,51</td><td class="sup">13</td></tr>
             <tr><td>ENTREGA 08</td><td class="sup">89,5%</td><td class="sup">100%</td><td class="sup">3,83</td><td class="sup">7</td></tr>
             <tr><td>ENTREGA 16</td><td class="sup">81,8%</td><td class="sup">99%</td><td class="sup">3,86</td><td class="sup">2</td></tr>
             <tr><td>ENTREGA 15</td><td class="sup">77,8%</td><td class="sup">87%</td><td class="sup">3,85</td><td class="sup">5</td></tr>
             <tr><td>ENTREGA 09</td><td class="sup">76,7%</td><td class="sup">74%</td><td class="sup">3,80</td><td class="sup">5</td></tr>
+            <tr><td>ENTREGA 17</td><td class="sup">75,1%</td><td class="sup">80%</td><td class="sup">3,86</td><td class="sup">4</td></tr>
             <tr><td>ENTREGA 04</td><td class="sup">75,0%</td><td class="sup">73%</td><td class="sup">3,84</td><td class="sup">6</td></tr>
             <tr><td>ENTREGA 01</td><td class="sup">73,9%</td><td class="sup">63%</td><td class="sup">3,86</td><td class="sup">2</td></tr>
             <tr><td>ENTREGA 05</td><td class="sup">73,5%</td><td class="sup">54%</td><td class="sup">3,89</td><td class="sup">4</td></tr>
-            <tr><td>ENTREGA 10</td><td class="sup">71,7%</td><td class="sup">49%</td><td class="sup">3,93</td><td class="sup">4</td></tr>
+            <tr><td>ENTREGA 10</td><td class="sup">71,7%</td><td class="sup">49%</td><td class="sup">3,93</td><td class="sup">5</td></tr>
             <tr><td>ENTREGA 03</td><td class="sup">70,9%</td><td class="sup">53%</td><td class="sup">3,88</td><td class="sup">4</td></tr>
             <tr><td>ENTREGA 11</td><td class="sup">70,8%</td><td class="sup">49%</td><td class="sup">3,79</td><td class="sup">4</td></tr>
             <tr><td>ENTREGA 14</td><td class="sup">70,0%</td><td class="sup">44%</td><td class="sup">3,85</td><td class="sup">5</td></tr>
@@ -2727,18 +2727,18 @@ atualizado em <time datetime="2026-12-03">03/12/2026</time>
             <th scope="col">Ocupação mediana</th><th scope="col">Densidade total</th>
             <th scope="col">Densidade de solo</th></tr></thead>
           <tbody>
-            <tr><td>0</td><td class="sup">146</td><td class="sup">74,2%</td><td class="sup">35,2</td><td class="sup">3,89</td></tr>
-            <tr><td>1</td><td class="sup">1.044</td><td class="sup">72,5%</td><td class="sup">43,2</td><td class="sup">3,85</td></tr>
-            <tr><td>2 a 3</td><td class="sup">2.276</td><td class="sup">68,8%</td><td class="sup">43,8</td><td class="sup">3,85</td></tr>
-            <tr><td>4 e 5</td><td class="sup">3.727</td><td class="sup">72,0%</td><td class="sup">66,9</td><td class="sup">3,86</td></tr>
-            <tr><td>6 a 8</td><td class="sup">2.313</td><td class="sup">81,1%</td><td class="sup">69,4</td><td class="sup">3,86</td></tr>
-            <tr><td>9 a 13</td><td class="sup">1.108</td><td class="sup">78,4%</td><td class="sup">67,5</td><td class="sup">3,87</td></tr>
-            <tr><td>14 ou mais</td><td class="sup">497</td><td class="sup">88,7%</td><td class="sup">70,3</td><td class="sup">3,84</td></tr>
+            <tr><td>0</td><td class="sup">141</td><td class="sup">73,0%</td><td class="sup">35,4</td><td class="sup">3,88</td></tr>
+            <tr><td>1</td><td class="sup">1.084</td><td class="sup">72,9%</td><td class="sup">50,2</td><td class="sup">3,85</td></tr>
+            <tr><td>2 a 3</td><td class="sup">2.377</td><td class="sup">69,4%</td><td class="sup">46,0</td><td class="sup">3,85</td></tr>
+            <tr><td>4 e 5</td><td class="sup">3.814</td><td class="sup">71,9%</td><td class="sup">66,8</td><td class="sup">3,86</td></tr>
+            <tr><td>6 a 8</td><td class="sup">2.453</td><td class="sup">80,3%</td><td class="sup">70,5</td><td class="sup">3,86</td></tr>
+            <tr><td>9 a 13</td><td class="sup">1.183</td><td class="sup">78,6%</td><td class="sup">67,4</td><td class="sup">3,85</td></tr>
+            <tr><td>14 ou mais</td><td class="sup">560</td><td class="sup">87,6%</td><td class="sup">69,4</td><td class="sup">3,73</td></tr>
           </tbody>
         </table>
       </div>
       <p class="note">
-        Medianas sobre 11.111 talhões cheios, em células de 2×2 m. A
+        Medianas sobre 11.612 talhões cheios, em células de 2×2 m. A
         contagem é do <strong>rastro no solo</strong>: a faixa iluminada a 1.210 m é
         bem mais larga que o rastro, então talhão vizinho recebe pulso sem ser
         contado. É um piso, e é por isso que a faixa de zero passadas não segue a
@@ -2747,7 +2747,7 @@ atualizado em <time datetime="2026-12-03">03/12/2026</time>
 <!--QUADRICULA_TABELAS:fim-->
 
       <p>
-        Ocupação mediana de 68,8% com 2 ou 3 passadas e 88,7% com 14 ou mais; correlação de +0,262 com o logaritmo das passadas. A correlação era de +0,326 antes da ENTREGA_16, que tem mediana de 2 passadas e 81,8% de ocupação.
+        Ocupação mediana de 69,4% com 2 ou 3 passadas e 87,6% com 14 ou mais; correlação de +0,264 com o logaritmo das passadas, sobre 11.612 talhões cheios. A correlação era de +0,326 antes da ENTREGA_16, que tem mediana de 2 passadas e 81,8% de ocupação. A ENTREGA_17, medida em 10/12/2026, tem mediana de 4 passadas e 75,1%.
       </p>
 
       <h4>O mapa</h4>
@@ -2762,7 +2762,7 @@ atualizado em <time datetime="2026-12-03">03/12/2026</time>
       </p>
 
       <!--QUADRICULA_DADOS:inicio-->
-      <script type="application/json" id="q-meta">{"arquivo": "quadriculas.json", "peso": "1,9 MiB", "gerado_em": "2026-11-26"}</script>
+      <script type="application/json" id="q-meta">{"arquivo": "quadriculas.json", "peso": "1,9 MiB", "gerado_em": "2026-12-10"}</script>
 <!--QUADRICULA_DADOS:fim-->
 
       <div class="qmapa">
